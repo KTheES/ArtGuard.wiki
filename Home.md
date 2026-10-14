@@ -12,8 +12,8 @@ ArtworkGuard는 등록한 창작물과 온라인 상품 이미지의 유사 후�
 
 - [저장소 README](https://github.com/KTheES/ArtGuard#readme)
 - [API 문서](https://github.com/KTheES/ArtGuard/blob/main/docs/STEP9_DETECTION_API.md)
-- [ADR 목록](https://github.com/KTheES/ArtGuard/tree/feat/wiki-collaboration/docs/adr)
-- [지원 운영 가이드](https://github.com/KTheES/ArtGuard/blob/feat/wiki-collaboration/docs/SUPPORT_OPERATIONS.md)
+- [ADR 목록](https://github.com/KTheES/ArtGuard/tree/main/docs/adr)
+- [지원 운영 가이드](https://github.com/KTheES/ArtGuard/blob/main/docs/SUPPORT_OPERATIONS.md)
 
 ---
 

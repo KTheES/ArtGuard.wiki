@@ -27,9 +27,21 @@ Set-Location backend
 .\gradlew.bat bootRun
 ```
 
-백엔드 상태는 `http://localhost:8080/actuator/health`, Swagger UI는 `http://localhost:8080/swagger-ui.html`에서 확인합니다.
+백엔드가 시작되면 `http://localhost:8080/actuator/health`에서 상태를 확인합니다. Swagger UI는 `http://localhost:8080/swagger-ui.html`입니다.
 
-## 4. 최초 검증
+## 4. 프런트엔드 실행
+
+별도 PowerShell에서 다음을 실행합니다.
+
+```powershell
+Set-Location frontend
+npm test
+npm run dev
+```
+
+정확한 명령은 저장소의 `frontend/package.json`과 [README](https://github.com/KTheES/ArtGuard/blob/main/frontend/README.md)를 우선합니다.
+
+## 5. 최초 검증
 
 ```powershell
 Set-Location backend
